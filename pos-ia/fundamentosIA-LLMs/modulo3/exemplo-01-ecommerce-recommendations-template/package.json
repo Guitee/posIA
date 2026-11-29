@@ -1,5 +1,5 @@
 {
-    "name": "ecommerce-recomendations-with-ml",
+    "name": "ecommerce-recommendations-with-ml",
     "version": "1.0.0",
     "description": "An e-commerce recommendation system with TensorFlow.js",
     "main": "index.js",
