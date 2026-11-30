@@ -1,0 +1,33 @@
+# Env
+.env
+.env.*
+!.env.example
+
+# Dataset (baixado do Kaggle, muito grande)
+data/raw/*
+!data/raw/.gitkeep
+
+# Artefatos de treino
+backend/artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Node / Nuxt
+node_modules/
+.nuxt/
+.output/
+.data/
+dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
